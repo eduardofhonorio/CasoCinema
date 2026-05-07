@@ -1,0 +1,17 @@
+@startuml
+class Cinema{
+    +id: int
+    +nome: string
+    +capacidade: int
+}
+
+class Filme{
+    +id: int
+    +data_hora: string
+    +publico: int
+}
+
+Cinema "1" *-- "*" Sessao
+Filme "1" *-- "*" Sessao
+
+@enduml

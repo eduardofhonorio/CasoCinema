@@ -1,0 +1,11 @@
+@startuml
+left to right direction
+actor "Funcionário" as Func
+actor "Espectador" as Esp
+
+rectangle "Sitema Cinema" {
+    Func -- (Gerenciar Sessões)
+    Func -- (Registar Público)
+    Esp -- (Consultar Filmes)
+}
+@enduml

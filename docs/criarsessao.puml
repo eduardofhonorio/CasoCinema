@@ -1,0 +1,13 @@
+@startuml
+start
+:Selecionar Filme;
+:Escolher Cinema e Horário;
+if (Conflito de Horário?) then (Sim)
+ :Exibir Erro;
+ stop
+else (Não)
+ :Salvar Sessão;
+ :Confirmar Sucesso;
+endif
+stop
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+View -> Controller -> listar_todos()
+Controller -> Service: buscar_filmes()
+Service -> Repository: get_all()
+Repository -> Database: SELECT *
+Database --> Repositor: dados
+Repository --> Controller: lista_objetos
+Service --> Controller : lista_filtrada
+Controller --> View: render_lista()
+@enduml
